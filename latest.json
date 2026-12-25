@@ -1,0 +1,12 @@
+{
+    "tag_name":  "v20261225-1402",
+    "name":  "v20261225-1402",
+    "published_at":  "2026-12-25T06:06:21Z",
+    "html_url":  "https://github.com/Sunbeam-5/MiHome-TestKit-Releases/releases/tag/v20261225-1402",
+    "body":  "## MiHome-TestKit v20261225-1402 (SMOKED)\n\n- Git commit: `b71da2c`\n- 修复：移除并自动清理与米家通知页「确定」按钮冲突的 `io.appium.settings`，补齐创建预检顺序提醒弹窗\n- 修复：解决通知编辑页 `type=2`「确认退出？」弹窗恢复死循环与多窗口底页「确定」误点\n- 新增：GitHub 更新镜像回落（超时/慢速 \u003c150 KB/s 自动切源 + HTTP Range 206 断点续传 + 仓库域名锁定与 UNSMOKED 拦截）\n- 增量更新包 SHA256：`2bfdc84a2dfa9d798bc45079f9807796cfd2f603fc111ec7d363cf6d1e010f19`",
+    "asset_name":  "MiHome-TestKit-AppUpdate-20261225-1402.zip",
+    "asset_url":  "https://github.com/Sunbeam-5/MiHome-TestKit-Releases/releases/download/v20261225-1402/MiHome-TestKit-AppUpdate-20261225-1402.zip",
+    "asset_size":  65087129,
+    "sha256_url":  "https://github.com/Sunbeam-5/MiHome-TestKit-Releases/releases/download/v20261225-1402/MiHome-TestKit-AppUpdate-20261225-1402.zip.sha256",
+    "sha256":  "2bfdc84a2dfa9d798bc45079f9807796cfd2f603fc111ec7d363cf6d1e010f19"
+}
