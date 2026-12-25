@@ -1,12 +1,12 @@
 {
-    "tag_name":  "v20261225-1402",
-    "name":  "v20261225-1402",
-    "published_at":  "2026-12-25T06:06:21Z",
-    "html_url":  "https://github.com/Sunbeam-5/MiHome-TestKit-Releases/releases/tag/v20261225-1402",
-    "body":  "# 米家智能场景自动化测试工具 更新说明（2026-12-25）\n\n## ✨ 新增功能\n\n1. **单手机多设备队列连跑**：设备页支持多选勾选、`全选 / 清空勾选` 与 `队列连跑 (N)`，可一次配置执行流程（仅自动化 / 仅手动控制 / 双侧连跑）与缓存策略，单台异常自动隔离，支持随时安全取消并输出逐台汇总。\n2. **历史扫描目录复用（自动化 / 手动分侧隔离）**：扫描成功后自动缓存操作目录，下次同款产品可直接「使用历史记录」免去重复扫读。\n3. **在线检查更新与镜像加速**：支持在「帮助 → 检查更新」一键增量更新（完整保留本机配置、历史记录与日志），直连较慢或超时时自动切换镜像断点续传。\n4. **状态栏实时通道显示 \u0026 Android 17 提醒**：右下角实时显示 `快通道 / 慢通道（安全模式）/ 待机`；检测到 Android 17（API 37+）设备时主动弹窗确认是否改用慢通道。\n\n## 🐛 问题修复\n\n1. **修复通知页「确定」按钮无响应**：移除并自动清理与米家冲突的 `io.appium.settings`，清理后弹窗提醒。\n2. **修复通知编辑页「确认退出？」恢复死循环**：增强多窗口弹窗识别与按钮配对，避免误点底页同名「确定」。\n3. **修复中文 / 空格 / 括号路径启动失败**：修复如 `…-0900 (2)` 等目录下 `启动工具.bat` 闪退或 Appium 无法启动的问题。\n4. **修复查看/重跑失败项无响应、批量创建界面卡顿与别名核验误判**：环境预检全量挪至后台；挂载核验兼容按键自定义别名（如 `按键3开 （射灯）`）；加固缓存异常容错。\n\n## ⚠️ 使用提醒\n\n- 请双击 `启动工具.bat` 启动（勿直接双击 `MiHomeTestKit.exe`）；优先使用 **Android 16 及以下** 手机跑快通道。\n",
-    "asset_name":  "MiHome-TestKit-AppUpdate-20261225-1402.zip",
-    "asset_url":  "https://github.com/Sunbeam-5/MiHome-TestKit-Releases/releases/download/v20261225-1402/MiHome-TestKit-AppUpdate-20261225-1402.zip",
-    "asset_size":  65087129,
-    "sha256_url":  "https://github.com/Sunbeam-5/MiHome-TestKit-Releases/releases/download/v20261225-1402/MiHome-TestKit-AppUpdate-20261225-1402.zip.sha256",
-    "sha256":  "2bfdc84a2dfa9d798bc45079f9807796cfd2f603fc111ec7d363cf6d1e010f19"
+    "tag_name":  "v20261225-1423",
+    "name":  "v20261225-1423",
+    "published_at":  "2026-12-25T06:27:16Z",
+    "html_url":  "https://github.com/Sunbeam-5/MiHome-TestKit-Releases/releases/tag/v20261225-1423",
+    "body":  "# 米家智能场景自动化测试工具 更新说明（2026-12-25）\n\n## ✨ 新增功能\n\n1. **启动自动检查更新与富文本更新说明**：打开工具后自动在后台静默检查新版本（无更新或离线不打扰）；发现新版本时以 Markdown 富文本格式弹出更新说明，支持一键增量更新（完整保留本机配置、历史记录与日志），直连较慢或超时时自动切换镜像断点续传。\n2. **单手机多设备队列连跑**：设备页支持多选勾选、`全选 / 清空勾选` 与 `队列连跑 (N)`，可一次配置执行流程（仅自动化 / 仅手动控制 / 双侧连跑）与缓存策略，单台异常自动隔离，支持随时安全取消并输出逐台汇总。\n3. **历史扫描目录复用（自动化 / 手动分侧隔离）**：扫描成功后自动缓存操作目录，下次同款产品可直接选择「使用历史记录」免去重复扫读。\n4. **状态栏实时通道显示 \u0026 Android 17 提醒**：右下角实时显示 `快通道 / 慢通道（安全模式）/ 待机`；检测到 Android 17（API 37+）设备时主动弹窗由使用者决定是否改用慢通道。\n\n## 🐛 问题修复\n\n1. **消除启动时 Node.js 防火墙「公用网络 / 专用网络」弹窗**：内置 Appium 服务统一仅监听本机回环地址 `127.0.0.1`，不再触发 Windows 防火墙入站弹窗。\n2. **修复通知页「确定」按钮无响应**：移除并自动清理与米家冲突的 `io.appium.settings`，清理时弹窗提醒。\n3. **修复通知编辑页「确认退出？」恢复死循环**：增强多窗口弹窗识别与按钮配对，避免误点底页同名「确定」。\n4. **修复中文 / 空格 / 括号路径启动失败及批量创建界面卡顿**：修复如 `…-0900 (2)` 等目录下 `启动工具.bat` 无法拉起 Appium 的问题；环境预检全量挪至后台线程；挂载核验兼容按键自定义别名（如 `按键3开 （射灯）`）。\n\n## ⚠️ 使用提醒\n\n- 请双击 `启动工具.bat` 启动（勿直接双击 `MiHomeTestKit.exe`）；优先使用 **Android 16 及以下** 手机跑快通道。\n",
+    "asset_name":  "MiHome-TestKit-AppUpdate-20261225-1423.zip",
+    "asset_url":  "https://github.com/Sunbeam-5/MiHome-TestKit-Releases/releases/download/v20261225-1423/MiHome-TestKit-AppUpdate-20261225-1423.zip",
+    "asset_size":  65088476,
+    "sha256_url":  "https://github.com/Sunbeam-5/MiHome-TestKit-Releases/releases/download/v20261225-1423/MiHome-TestKit-AppUpdate-20261225-1423.zip.sha256",
+    "sha256":  "882c1e1dc6770f2eda72dcedecc71827acd2b45f4e86a1c29abe01f8089c4533"
 }
